@@ -85,7 +85,6 @@ Everything a plane is made of lives in its config's `GebsFlight` class, with the
 * every force goes in through `Transport.ApplyForceAt`, the engine's deterministic physics that a correction replays, at points taken from the physics body's own position;
 * nothing reads what each machine keeps its own copy of, such as the weather's wind.
 
-
 ## Flying the Cub
 
 | Key | Does |
