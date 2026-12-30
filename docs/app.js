@@ -9,7 +9,7 @@
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   // The Steam Workshop page, once the mod is published there. Empty: every Workshop link stays hidden.
-  const WORKSHOP = "";
+  const WORKSHOP = "https://steamcommunity.com/sharedfiles/filedetails/?id=2886269800";
   $$("[data-workshop]").forEach(a => { if (WORKSHOP) a.href = WORKSHOP; else a.hidden = true; });
 
   const classnames = [

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Geb's Aircraft 0.3.0. Paste these entries inside <spawnabletypes> in your mission's cfgspawnabletypes.xml. The floatplanes need none. -->
+<spawnabletypes>
+    <!-- The Piper PA-18 Super Cub -->
+    <type name="GebsPA18_Yellow">
+        <attachments chance="1.00">
+            <item name="GebsPA18_Wheel" chance="1.0" />
+        </attachments>
+        <attachments chance="1.00">
+            <item name="GebsPA18_Wheel" chance="1.0" />
+        </attachments>
+    </type>
+    <type name="GebsPA18_Winter">
+        <attachments chance="1.00">
+            <item name="GebsPA18_Wheel" chance="1.0" />
+        </attachments>
+        <attachments chance="1.00">
+            <item name="GebsPA18_Wheel" chance="1.0" />
+        </attachments>
+    </type>
+    <type name="GebsPA18_Desert">
+        <attachments chance="1.00">
+            <item name="GebsPA18_Wheel" chance="1.0" />
+        </attachments>
+        <attachments chance="1.00">
+            <item name="GebsPA18_Wheel" chance="1.0" />
+        </attachments>
+    </type>
+    <!-- The Messerschmitt Bf 109 E-3 -->
+    <type name="GebsBF109E3">
+        <attachments chance="1.00">
+            <item name="GebsBF109_Wheel" chance="1.0" />
+        </attachments>
+        <attachments chance="1.00">
+            <item name="GebsBF109_Wheel" chance="1.0" />
+        </attachments>
+    </type>
+    <type name="GebsBF109E3_Winter">
+        <attachments chance="1.00">
+            <item name="GebsBF109_Wheel" chance="1.0" />
+        </attachments>
+        <attachments chance="1.00">
+            <item name="GebsBF109_Wheel" chance="1.0" />
+        </attachments>
+    </type>
+    <type name="GebsBF109E3_Desert">
+        <attachments chance="1.00">
+            <item name="GebsBF109_Wheel" chance="1.0" />
+        </attachments>
+        <attachments chance="1.00">
+            <item name="GebsBF109_Wheel" chance="1.0" />
+        </attachments>
+    </type>
+    <!-- The Heinkel He 162 A-2: keep it on a test server until its flight checks are done -->
+    <type name="GebsHe162A2">
+        <attachments chance="1.00">
+            <item name="GebsHe162_Wheel" chance="1.0" />
+        </attachments>
+        <attachments chance="1.00">
+            <item name="GebsHe162_Wheel" chance="1.0" />
+        </attachments>
+        <attachments chance="1.00">
+            <item name="GebsHe162_NoseWheel" chance="1.0" />
+        </attachments>
+    </type>
+</spawnabletypes>

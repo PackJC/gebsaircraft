@@ -1,8 +1,6 @@
 <h1 align="center">
   <br>
-  <a href="https://packjc.github.io/gebsaircraft/"><img src="docs/assets/gebsaircraft-banner.jpg" alt="Geb's Aircraft — the Piper Cub and the Bf 109, on wheels and on floats" width="600"></a>
-  <br>
-  <a href="https://discord.gg/G8uSGZ8yyf"><img src="https://img.shields.io/badge/Join-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Discord"></a>
+  <a href="https://packjc.github.io/gebsaircraft/"><img src="docs/assets/gebsaircraft-banner.jpg" alt="Geb's Aircraft" width="600"></a>
   <br>
 </h1>
 
@@ -11,20 +9,22 @@
 <p align="center">
   <img alt="Mod Version" src="https://img.shields.io/badge/Mod-v0.3.0-blue?style=for-the-badge">
   <img alt="DayZ Version" src="https://img.shields.io/badge/DayZ-v1.30-teal?style=for-the-badge">
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2886269800"><img alt="Workshop Subscribers" src="https://img.shields.io/steam/subscriptions/2886269800?style=for-the-badge&color=purple&label=Workshop%20Subs"></a>
   <a href="https://packjc.github.io/gebsaircraft/"><img alt="Website" src="https://img.shields.io/badge/Website-Pilot's%20Notes-5ab8ff?style=for-the-badge"></a>
+  <a href="https://discord.gg/G8uSGZ8yyf"><img alt="Join the Discord" src="https://img.shields.io/badge/Join-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
 </p>
 
 <p align="center">
   <a href="https://packjc.github.io/gebsaircraft/">Website</a> •
-  <a href="#information">Information</a> •
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2886269800">Steam Workshop</a> •
   <a href="#key-features">Key Features</a> •
   <a href="#how-it-works">How It Works</a> •
   <a href="#flying-the-cub">Flying</a> •
-  <a href="#server-setup">Server Setup</a> •
+  <a href="#installation">Installation</a> •
   <a href="#classnames">Classnames</a> •
   <a href="CHANGELOG.md">Changelog</a> •
   <a href="#credits">Credits</a> •
-  <a href="#license">License</a>
+  <a href="#license">License &amp; Terms</a>
 </p>
 
 ## Information
@@ -39,24 +39,24 @@ DayZ has no aircraft. Geb's Aircraft adds them, on a realistic flight model and 
 
 The Cubs and Bf 109s also come in **winter** and **desert** camouflage. The He 162 has one worn late-war camouflage, without swastikas. The [website](https://packjc.github.io/gebsaircraft/) has flying notes, server setup and classnames.
 
-## Key Features
-
-- **A real flight model:** every wing panel and tail surface gets its own airflow, so rolling, yawing and the stall come out of the air itself. A wing that stalls first drops and can spin the plane
-- **Propellers with character:** thrust that falls off with speed, torque that rolls the plane, a corkscrew slipstream on the fin, and on the 109 the propeller's gyroscopic kick
-- **Wheels and floats:** sprung wheels that grip up to their load, a steering tailwheel and toe brakes; floats simulated in slices, with buoyancy, planing on the step, the hump of the takeoff run, water rudders, spray and the sound of the water
-- **Engines and fuel:** start them with the start action, run them on their own tanks, refill them from a jerrycan; crashes damage the engine or the airframe where they hit, and a propeller in the water drowns the engine
-- **The 109's cockpit:** fifteen German instruments with moving needles, a stick, pedals, throttle and flap wheel that move, gear lamps, and an inertia starter you hear wind up
-- **The He 162:** jet thrust and turbine spool-up, three removable wheels, animated cockpit controls and eight instrument faces with nine moving needles; an orange exhaust flame that grows with the throttle, with heat haze
-- **An instrument panel on the HUD** in place of a car's speedometer
-- **Arcade flying** for the Cub on floats: the keys ask for turn rates and the plane flies itself
-- **Winter and desert camouflage** for the Cubs and Bf 109s, the floats painted to match
-- **Smooth in multiplayer:** the server and the pilot's machine fly the same plane
-- **Standalone:** no Community Framework, no other mods
-
 ## Requirements
 
-- DayZ 1.30
-- None. No Community Framework, no other mods. Load it on the server and every client.
+* DayZ 1.30. No other mods are needed: load Geb's Aircraft on both the server and every client.
+
+## Key Features
+
+* **A real flight model:** every wing panel and tail surface gets its own airflow, so rolling, yawing and the stall come out of the air itself. A wing that stalls first drops and can spin the plane
+* **Propellers with character:** thrust that falls off with speed, torque that rolls the plane, a corkscrew slipstream on the fin, and on the 109 the propeller's gyroscopic kick
+* **Wheels and floats:** sprung wheels that grip up to their load, a steering tailwheel and toe brakes; floats simulated in slices, with buoyancy, planing on the step, the hump of the takeoff run, water rudders, spray and the sound of the water
+* **Engines and fuel:** start them with the start action, run them on their own tanks, refill them from a jerrycan; crashes damage the engine or the airframe where they hit, and a propeller in the water drowns the engine
+* **The 109's cockpit:** fifteen German instruments with moving needles, a stick, pedals, throttle and flap wheel that move, gear lamps, and an inertia starter you hear wind up
+* **The He 162:** jet thrust and turbine spool-up, three removable wheels, animated cockpit controls and eight instrument faces with nine moving needles; an orange exhaust flame that grows with the throttle, with heat haze
+* **An instrument panel on the HUD** in place of a car's speedometer
+* **Arcade flying** for the Cub on floats: the keys ask for turn rates and the plane flies itself
+* **Winter and desert camouflage** for the Cubs and Bf 109s, the floats painted to match
+* **Smooth in multiplayer:** the server and the pilot's machine fly the same plane
+* **Standalone:** no Community Framework, no other mods
+* **Supported languages**: English for now. If you'd like to translate it, tell us in the [Discord](https://discord.gg/G8uSGZ8yyf).
 
 ## How It Works
 
@@ -226,11 +226,14 @@ The Super Cub on twin floats (`GebsPA18F_Yellow`, `_Winter`, `_Desert`), flown a
 * **Landing.** Close the throttle and let go. It slows to about 85 km/h and settles towards the water at about 1.5 m/s, wings level, and lands by itself. Holding S for the last few metres makes it a little softer.
 * **Tuning.** `class Arcade` in its `GebsFlight` (`data/config.cpp`): the rates at full stick, how fast it levels, the bank limit, the climb and dive limits, the stall margin and the water attitude. Another plane gets the same assist by adding the class to its `GebsFlight`.
 
-## Server Setup
+## Installation
 
-1. Load the mod with `-mod=@gebsaircraft` on the server and every client, and copy its `.bikey` into the server's `keys` folder.
-2. Add the planes to `db/types.xml` and their wheels to `cfgspawnabletypes.xml`. Ready-made entries for every plane, scheme and wheel are on the website: [types](https://packjc.github.io/gebsaircraft/server/gebsaircraft-types.xml), [spawnable types](https://packjc.github.io/gebsaircraft/server/gebsaircraft-spawnabletypes.xml).
-3. The planes have no spawn points yet (nominal 0). Place them with admin tools, or give them an event of their own at the airfields. A new plane comes with half tanks. A debug spawn supplies the removable wheels, full tanks and an open door or canopy; the He 162 needs two main wheels and its separate nose wheel. COT's own spawner doesn't call this for a plane, so a COT spawn has the half tanks.
+1. Subscribe to Geb's Aircraft on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2886269800).
+2. Install the published `@gebsaircraft` folder beside the DayZ server executable.
+3. Copy the included `.bikey` into the server's `keys` folder.
+4. Add `-mod=@gebsaircraft` to the server launch parameters. Every connecting player must load the same Workshop mod.
+5. Add the planes to `db/types.xml` and their wheels to `cfgspawnabletypes.xml`. Ready-made entries for every plane, scheme and wheel are on the website: [types](https://packjc.github.io/gebsaircraft/server/gebsaircraft-types.xml), [spawnable types](https://packjc.github.io/gebsaircraft/server/gebsaircraft-spawnabletypes.xml).
+6. The planes have no spawn points yet (nominal 0). Place them with admin tools, or give them an event of their own at the airfields. A new plane comes with half tanks. A debug spawn supplies the removable wheels, full tanks and an open door or canopy; the He 162 needs two main wheels and its separate nose wheel. COT's own spawner doesn't call this for a plane, so a COT spawn has the half tanks.
 
 The He 162's economy entry is `GebsHe162A2`. Add two guaranteed `GebsHe162_Wheel` attachment entries and one `GebsHe162_NoseWheel` entry in `cfgspawnabletypes.xml`; the supplied download includes all three. Keep the new jet on a test server until its live flight checks are complete.
 
@@ -238,9 +241,11 @@ In COT, spawn a plane with the health at full (1200) or left empty. COT applies 
 
 **Updating from a version before 0.2:** delete every plane on the server before updating. Planes used to be cars underneath and are saved differently now; an old saved plane won't load.
 
+The [server-owner guide](https://packjc.github.io/gebsaircraft/#install) walks through every step, with copy-ready XML.
+
 ## Classnames
 
-| Class | What |
+| Classname | Description |
 | --- | --- |
 | `GebsPA18_Yellow` | Piper PA-18 Super Cub, Cub Yellow |
 | `GebsPA18_Winter`, `GebsPA18_Desert` | The Super Cub in winter (white and grey) and desert (sand and brown) camouflage |
@@ -278,35 +283,39 @@ The models, textures and sounds are generated by Python and Blender tools from t
 
 **Packing:** pack the folder as one PBO with the prefix `gebsaircraft`; `docs/`, `.github/` and the Markdown files can stay out of it. Copy `mod.cpp` into `@gebsaircraft` next to `Addons`; without it the game logs `Can't load @gebsaircraft/Anims/cfg/skeletons.anim.xml` on every start. Addon Builder only packs the file types on its *List of files to copy directly* (Options): add `*.layout`, or the instrument panel's layout (`data/gui/gebsplanehud.layout`) is left out and the script log says `Cannot open layout`. (The mod was GebsPlanes until 0.3.0: its folder, PBO prefix and every path in it are now gebsaircraft. The classes, keybinds and saved planes are the same.)
 
-## The Geb's family
+## The Geb's Family
 
 Every mod by Geb stands on its own, so a server can run the ones it wants:
 
 * [Gebsfish](https://github.com/PackJC/gebsfish) ([wiki](https://packjc.github.io/gebsfish/)): the fishing overhaul, with 94 catchable species, rods, lures, coolers, the jon boat and more
-* [Geb's Animals](https://github.com/PackJC/gebsanimals) ([website](https://packjc.github.io/gebsanimals/)): 15 wildlife species
-* [Geb's Plants](https://github.com/PackJC/gebsplants) ([website](https://packjc.github.io/gebsplants/)): 30 garden crops including wild ginseng
+* [Geb's Animals](https://github.com/PackJC/gebsanimals) ([website](https://packjc.github.io/gebsanimals/)): 30 wildlife species
+* [Geb's Plants](https://github.com/PackJC/gebsplants) ([website](https://packjc.github.io/gebsplants/)): 85 garden crops including wild ginseng and berries
 * [Geb's Mushrooms](https://github.com/PackJC/gebsmushrooms) ([website](https://packjc.github.io/gebsmushrooms/)): 69 edible, poisonous and psychedelic fungi
 * [Alien Invasion](https://github.com/PackJC/alieninvasion) ([website](https://packjc.github.io/alieninvasion/)): UFO crash sites, Little Green Men and the Montauk plasma rifle
 * [Geb's Aircraft](https://github.com/PackJC/gebsaircraft) ([website](https://packjc.github.io/gebsaircraft/)) (this mod): the Super Cub, the Bf 109, the He 162 and two floatplanes
-* [Thanksgiving](https://steamcommunity.com/sharedfiles/filedetails/?id=2886269800) (Workshop): Pilgrim clothes, turkeys and a flintlock musket for the holiday
-* [Great Smoky Mountains](https://github.com/PackJC/greatsmokymountains) ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2812533524)): a 20 x 20 km map of the Smokies at real scale
+* [Great Smoky Mountains](https://github.com/PackJC/greatsmokymountains) ([website](https://packjc.github.io/greatsmokymountains/)): a 20 x 20 km map of the Smokies at real scale
 
 ## Credits
 
-- Geb — creator and author
-- **Bf 109 E-3 model:** - **Piper PA-18 model:** CadNav (cadnav.com), `Models_E0502A085`, used under its terms: free to use and modify as part of a project, not to be resold or redistributed on its own, the source credited. Rebuilt and repainted here: the engine and a photo left out, the swastika painted off its fin, the upper camouflage, undersides, markings, cockpit, instrument faces and placards painted from scratch.
+- Geb, creator and author
+- **Piper PA-18 model:** `Models_G0404A721`, retextured here.
+- **Bf 109 E-3 model:** CadNav (cadnav.com), `Models_E0502A085`, used under its terms: free to use and modify as part of a project, not to be resold or redistributed on its own, the source credited. Rebuilt and repainted here: the engine and a photo left out, the swastika painted off its fin, the upper camouflage, undersides, markings, cockpit, instrument faces and placards painted from scratch.
 - **Bf 109 sounds:** synthesised from how a DB 601 makes them (no recordings).
 - **He 162 A-2 source model:** [CadNav](http://www.cadnav.com/), archive `1-131125222311`, `HE 162 A2 SALAMANDER/He162.max`. Used under the readme supplied with the archive: use and modification as part of a project, with CadNav credited; standalone resale or redistribution of the model is prohibited. Converted and adapted for DayZ, with new materials, instrument artwork, controls, gear rig and original synthesized jet sounds. The source readme is retained with the authoring source outside this repository.
 - **Floats:** modelled here; the 109 W's after a photo of a 109 on floats. Their water sounds and spray are vanilla DayZ's boat's, used from the game, not copied.
 - **Cub engine audio:** vanilla's Sarka (CivilianSedan) engine, standing in until the Cub has recordings of its own.
+- The DayZ community for reporting bugs and inspiration throughout the life of the mod
 
-Contributions and bug reports are welcome through this repository's issues and pull requests.
+## Support
+
+If you like Geb's Aircraft and think it has improved your server in any way, consider contributing! We are always looking for help with ideas, new models, and any monetary support that can help improve the mod. Open a ticket in the [Discord](https://discord.gg/G8uSGZ8yyf) to discuss how you can contribute, or report a bug on [GitHub](https://github.com/PackJC/gebsaircraft/issues).
 
 ## License
 
 [Attribution-NonCommercial-NoDerivatives 4.0 International](https://github.com/PackJC/gebsaircraft/blob/main/LICENSE). The 3D models keep their own licences, which this can't widen (see Credits).
 
 ## Usage & Terms
+
 This item is NOT authorized (strictly forbidden) for any of these conditions:
 - posting on Steam, except under the Steam account Cole.
 - hosting on any download server other than Geb's Aircraft current workshop download.
@@ -315,6 +324,17 @@ This item is NOT authorized (strictly forbidden) for any of these conditions:
 - to create derivative works.
 
 ## PERMISSION IS NOT GRANTED FOR THIS MOD TO BE INCLUDED IN A "SERVER PACK" or "MOD PACK" DO NOT EVEN ASK TO REPACK. NO. NOT ALLOWED.
+
 Use a Collection if you want to include this mod on your server for your users.
+
+## Monetization
+
+You are hereby given monetization approval under the conditions that you follow the DayZ Server Monetization agreement and have obtained permission from Bohemia. Read more here: https://www.bohemia.net/monetization
+
+## Donations
+
+We accept donations at https://www.paypal.com/paypalme/packjc. Every dollar counts and we greatly appreciate any contributions!
+
+### Copyright © Smoky Mountain Software 2022-2026
 
 DayZ and Bohemia Interactive are trademarks or registered trademarks of Bohemia Interactive. This community project is not affiliated with or endorsed by Bohemia Interactive.
